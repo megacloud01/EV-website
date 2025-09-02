@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV Connect | Electric Vehicle Information Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">EV Connect</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="vehicles.html">EV Vehicles</a></li>
+                <li><a href="charging.html">Charging Points</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Dive In The Future With Electric Vehicle</h1>
+            <p>Explore the world of electric vehicles and sustainable transportation</p>
+            <a href="vehicles.html" class="cta-button">Browse EVs</a>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro">
+        <h2>Why Choose Electric?</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <img src="eco-friendly.jpg" alt="Eco Friendly">
+                <h3>Eco Friendly</h3>
+                <p>Zero emissions for a cleaner environment</p>
+            </div>
+            <div class="benefit-card">
+                <img src="cost.jpeg" alt="Cost Savings">
+                <h3>Cost Savings</h3>
+                <p>Lower fuel and maintenance costs</p>
+            </div>
+            <div class="benefit-card">
+                <img src="performancee.jpeg" alt="Performance" >
+                <h3>High Performance</h3>
+                <p>Instant torque and smooth acceleration</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured EVs Section -->
+    <section class="featured">
+        <h2>Popular EV Models</h2>
+        <div class="featured-container" id="featured-evs">
+            <!-- JavaScript will populate this -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About EV Connect</h3>
+                <p>Your trusted source for electric vehicle information and resources.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="vehicles.html">EV Vehicles</a></li>
+                    <li><a href="charging.html">Charging Points</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Subscribe</h3>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EV Connect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="dark-mode.js"></script>
+</body>
+</html>

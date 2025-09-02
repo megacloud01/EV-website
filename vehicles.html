@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>EV Connect | Electric Vehicle Information Hub</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="vehicles.css">
+        <link rel="stylesheet" href="dark-mode.css">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <!-- Same navigation as index.html -->
+     <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">EV Connect</div>
+            <ul class="nav-links">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="vehicles.html" class="active">EV Vehicles</a></li>
+                <li><a href="charging.html">Charging Points</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="vehicles-page">
+        <section class="filter-section">
+            <h1>Browse Electric Vehicles</h1>
+            <div class="filters">
+                <select id="brand-filter">
+                    <option value="all">All Brands</option>
+                    <option value="tesla">Tesla</option>
+                    <option value="ford">Ford</option>
+                    <option value="chevrolet">Chevrolet</option>
+                    <!-- More brands -->
+                </select>
+                <select id="price-filter">
+                    <option value="all">All Prices</option>
+                    <option value="under-30">Under $30k</option>
+                    <option value="30-50">$30k - $50k</option>
+                    <option value="over-50">Over $50k</option>
+                </select>
+                <select id="range-filter">
+                    <option value="all">All Ranges</option>
+                    <option value="under-200">Under 200 miles</option>
+                    <option value="200-300">200-300 miles</option>
+                    <option value="over-300">Over 300 miles</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="vehicles-grid">
+            <div class="vehicle-container" id="all-vehicles">
+                <!-- JavaScript will populate this -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Same footer as index.html -->
+     <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About EV Connect</h3>
+                <p>Your trusted source for electric vehicle information and resources.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="vehicles.html">EV Vehicles</a></li>
+                    <li><a href="charging.html">Charging Points</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Subscribe</h3>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 EV Connect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="vehicles.js"></script>
+    <script src="dark-mode.js"></script>
+</body>
+</html>

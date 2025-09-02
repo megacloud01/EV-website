@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Charging Setup | EV Connect</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../dark-mode.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom Styles for Charging Guide */
+        .step-container {
+            counter-reset: step;
+            margin: 3rem 0;
+        }
+        .step-card {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+            align-items: flex-start;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            position: relative;
+        }
+        .step-card::before {
+            counter-increment: step;
+            content: counter(step);
+            background: #2E8B57;
+            color: white;
+            font-weight: bold;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            position: absolute;
+            left: -20px;
+            top: -20px;
+        }
+        .step-icon {
+            font-size: 2rem;
+            color: #2E8B57;
+            min-width: 60px;
+            text-align: center;
+        }
+        .charger-comparison {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        .charger-card {
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 1.5rem;
+            transition: transform 0.3s;
+        }
+        .charger-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .charger-card h3 {
+            color: #2E8B57;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 0.5rem;
+        }
+        .pros-cons {
+            margin-top: 1rem;
+        }
+        .pros-cons ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .pros-cons li {
+            padding: 0.3rem 0;
+            position: relative;
+            padding-left: 25px;
+        }
+        .pros-cons li.pro::before {
+            content: "✓";
+            color: #2E8B57;
+            position: absolute;
+            left: 0;
+        }
+        .pros-cons li.con::before {
+            content: "✗";
+            color: #e74c3c;
+            position: absolute;
+            left: 0;
+        }
+        .interactive-diagram {
+            text-align: center;
+            margin: 3rem 0;
+            position: relative;
+        }
+        #diagram {
+            max-width: 100%;
+            border-radius: 8px;
+            cursor: zoom-in;
+            transition: transform 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        #diagram.zoomed {
+            transform: scale(1.8);
+            cursor: zoom-out;
+            z-index: 100;
+            position: relative;
+        }
+        .cost-calculator {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 3rem 0;
+        }
+        .calculator-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .calculator-input {
+            margin-bottom: 1rem;
+        }
+        .calculator-input label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        .calculator-input input, .calculator-input select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .calculator-result {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 5px;
+            margin-top: 1.5rem;
+            text-align: center;
+            font-size: 1.2rem;
+            border-left: 4px solid #2E8B57;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation (Same as Batteries Page) -->
+      <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">EV Connect</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../vehicles.html">EVs</a></li>
+                <li><a href="../charging.html">Charging</a></li>
+                <li><a href="../resources.html" class="active">Resources</a></li>
+                <li><a href="../contact.html">Contact Us</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="article-hero" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../ev-charging.jpeg');">
+        <h1>Home Charging Setup Guide</h1>
+        <p>Everything you need to install a Level 2 charger at home</p>
+    </section>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <a href="../index.html">Home</a> > <a href="../articles/charging.html">Guides</a> > <span>Home Charging</span>
+    </div>
+
+    <!-- Article Content -->
+    <article class="article-content">
+        <div class="article-meta">
+            <span><i class="fas fa-user"></i> By John Smith</span>
+            <span><i class="fas fa-calendar-alt"></i> November 2, 2023</span>
+            <span><i class="fas fa-clock"></i> 10 min read</span>
+        </div>
+
+        <h2>Why Install a Home Charger?</h2>
+        <p>Level 2 chargers (240V) are <strong>3-5x faster</strong> than standard outlets. Benefits include:</p>
+        <ul>
+            <li>Fully charge overnight (vs. days with Level 1)</li>
+            <li>Smart scheduling to use off-peak electricity rates</li>
+            <li>Increased home value with EV-ready infrastructure</li>
+        </ul>
+
+        <div class="charger-comparison">
+            <div class="charger-card">
+                <h3>Tesla Wall Connector</h3>
+                <p><strong>Speed:</strong> 44 miles/hour</p>
+                <p><strong>Price:</strong> $550</p>
+                <div class="pros-cons">
+                    <ul>
+                        <li class="pro">Best for Tesla vehicles</li>
+                        <li class="pro">Sleek design</li>
+                        <li class="con">Limited to Tesla without adapter</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="charger-card">
+                <h3>JuiceBox 40</h3>
+                <p><strong>Speed:</strong> 30 miles/hour</p>
+                <p><strong>Price:</strong> $649</p>
+                <div class="pros-cons">
+                    <ul>
+                        <li class="pro">Works with all EVs</li>
+                        <li class="pro">Advanced scheduling features</li>
+                        <li class="con">Bulky design</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <h2>Installation Process</h2>
+        <div class="step-container">
+            <div class="step-card">
+                <div class="step-icon">
+                    <i class="fas fa-search-location"></i>
+                </div>
+                <div>
+                    <h3>Choose Location</h3>
+                    <p>Install within 20 feet of your parking spot. Consider:</p>
+                    <ul>
+                        <li>Proximity to electrical panel</li>
+                        <li>Weather protection for outdoor units</li>
+                        <li>Cable length (most include 18-25 foot cables)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step-card">
+                <div class="step-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <div>
+                    <h3>Hire a Licensed Electrician</h3>
+                    <p>Required for 240V circuit installation. Average costs:</p>
+                    <table class="article-table">
+                        <tr>
+                            <th>Panel Upgrade</th>
+                            <th>Cost Range</th>
+                        </tr>
+                        <tr>
+                            <td>Existing capacity</td>
+                            <td>$300-$800</td>
+                        </tr>
+                        <tr>
+                            <td>New subpanel needed</td>
+                            <td>$1,200-$3,000</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="interactive-diagram">
+            <h3>Typical Home Charging Setup</h3>
+            <img src="../ev-charging-diagram.avif" alt="Home EV charging installation diagram" id="diagram" onclick="toggleZoom()">
+            <p class="caption">Click to zoom. Diagram shows charger, electrical panel, and conduit routing.</p>
+        </div>
+
+        <div class="cost-calculator">
+            <h2><i class="fas fa-calculator"></i> Installation Cost Estimator</h2>
+            <div class="calculator-grid">
+                <div class="calculator-input">
+                    <label for="charger-type">Charger Model</label>
+                    <select id="charger-type">
+                        <option value="550">Tesla Wall Connector ($550)</option>
+                        <option value="649">JuiceBox 40 ($649)</option>
+                        <option value="700">Other ($700 avg)</option>
+                    </select>
+                </div>
+                <div class="calculator-input">
+                    <label for="install-type">Installation Complexity</label>
+                    <select id="install-type">
+                        <option value="500">Simple (Existing capacity, short run)</option>
+                        <option value="1200">Moderate (New circuit, medium run)</option>
+                        <option value="2500">Complex (Panel upgrade, long run)</option>
+                    </select>
+                </div>
+            </div>
+            <button onclick="calculateCost()" class="cta-button">Calculate Total Cost</button>
+            <div id="calculator-result" class="calculator-result" style="display: none;">
+                Estimated Total: <span id="total-cost">$0</span>
+            </div>
+        </div>
+    </article>
+
+    <script>
+        // Diagram Zoom
+        function toggleZoom() {
+            document.getElementById('diagram').classList.toggle('zoomed');
+        }
+
+        // Cost Calculator
+        function calculateCost() {
+            const chargerCost = parseInt(document.getElementById('charger-type').value);
+            const installCost = parseInt(document.getElementById('install-type').value);
+            const total = chargerCost + installCost;
+            
+            document.getElementById('total-cost').textContent = '$' + total.toLocaleString();
+            document.getElementById('calculator-result').style.display = 'block';
+        }
+    </script>
+    <script src="../dark-mode.js"></script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV Tax Credits | EV Connect</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../dark-mode.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Tax Credits Custom Styles */
+        .credit-card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-left: 4px solid #2E8B57;
+        }
+        .credit-card h2 {
+            color: #2E8B57;
+            margin-top: 0;
+        }
+        .eligibility-criteria {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .criteria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .criteria-item {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+        .criteria-icon {
+            color: #2E8B57;
+            font-size: 1.2rem;
+            margin-top: 0.2rem;
+        }
+        .state-incentives {
+            margin: 3rem 0;
+        }
+        .state-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .state-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .state-card:hover {
+            transform: translateY(-5px);
+        }
+        .state-card h3 {
+            color: #2E8B57;
+            margin-top: 0;
+        }
+        .tax-form {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 3rem 0;
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .form-note {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 0.5rem;
+        }
+        .result-banner {
+            background: #2E8B57;
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            margin: 2rem 0;
+            display: none;
+        }
+        .result-banner h3 {
+            margin-top: 0;
+        }
+        .result-amount {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation (Same as Batteries Page) -->
+     <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">EV Connect</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../vehicles.html">EVs</a></li>
+                <li><a href="../charging.html">Charging</a></li>
+                <li><a href="../resources.html" class="active">Resources</a></li>
+                <li><a href="../contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="article-hero" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/tax-hero.jpg');">
+        <h1>EV Tax Credits Explained</h1>
+        <p>Maximize your savings with federal and state incentives for electric vehicles</p>
+    </section>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <a href="../index.html">Home</a> > <a href="../articles/tax-credits.html">Guides</a> > <span>Tax Credits</span>
+    </div>
+
+    <!-- Article Content -->
+    <article class="article-content">
+        <div class="article-meta">
+            <span><i class="fas fa-user"></i> By Sarah Johnson</span>
+            <span><i class="fas fa-calendar-alt"></i> December 10, 2023</span>
+            <span><i class="fas fa-clock"></i> 7 min read</span>
+        </div>
+
+        <div class="credit-card">
+            <h2><i class="fas fa-star"></i> Federal Tax Credit</h2>
+            <p>The U.S. government offers up to <strong>$7,500</strong> for new EV purchases. Key details:</p>
+            <ul>
+                <li>Non-refundable credit applied to your tax liability</li>
+                <li>No income limits for 2023-2032</li>
+                <li>Final assembly must be in North America</li>
+            </ul>
+        </div>
+
+        <div class="eligibility-criteria">
+            <h3><i class="fas fa-check-circle"></i> Eligibility Requirements</h3>
+            <div class="criteria-grid">
+                <div class="criteria-item">
+                    <div class="criteria-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div>
+                        <h4>Vehicle Price</h4>
+                        <p>MSRP ≤ $80,000 for SUVs/vans, ≤ $55,000 for others</p>
+                    </div>
+                </div>
+                <div class="criteria-item">
+                    <div class="criteria-icon">
+                        <i class="fas fa-battery-three-quarters"></i>
+                    </div>
+                    <div>
+                        <h4>Battery Capacity</h4>
+                        <p>≥ 7 kWh for PHEVs, ≥ 17 kWh for full EVs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="state-incentives">
+            <h2><i class="fas fa-map-marked-alt"></i> State Incentives</h2>
+            <p>Many states offer additional rebates and perks:</p>
+            <div class="state-grid">
+                <div class="state-card">
+                    <h3>California</h3>
+                    <p class="rebate-amount">$2,000</p>
+                    <p>Clean Vehicle Rebate</p>
+                </div>
+                <div class="state-card">
+                    <h3>New York</h3>
+                    <p class="rebate-amount">$1,000</p>
+                    <p>Drive Clean Rebate</p>
+                </div>
+                <div class="state-card">
+                    <h3>Colorado</h3>
+                    <p class="rebate-amount">$5,000</p>
+                    <p>Tax Credit</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tax-form">
+            <h2><i class="fas fa-calculator"></i> Tax Credit Estimator</h2>
+            <div class="form-group">
+                <label for="vehicle-price">Vehicle Price ($)</label>
+                <input type="number" id="vehicle-price" placeholder="e.g., 45000">
+            </div>
+            <div class="form-group">
+                <label for="battery-size">Battery Size (kWh)</label>
+                <input type="number" id="battery-size" placeholder="e.g., 75">
+                <p class="form-note">Find this in your vehicle specifications</p>
+            </div>
+            <div class="form-group">
+                <label for="state">State</label>
+                <select id="state">
+                    <option value="0">Select your state</option>
+                    <option value="2000">California</option>
+                    <option value="1000">New York</option>
+                    <option value="5000">Colorado</option>
+                    <option value="0">Other (No state rebate)</option>
+                </select>
+            </div>
+            <button onclick="calculateCredit()" class="cta-button">Calculate My Savings</button>
+            <div id="tax-result" class="result-banner">
+                <h3>Your Estimated Savings</h3>
+                <div class="result-amount" id="savings-amount">$0</div>
+                <p>Federal + State incentives</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <h3><i class="fas fa-file-alt"></i> Claiming Your Credit</h3>
+            <p>File <strong>IRS Form 8936</strong> with your tax return. Keep your purchase agreement and VIN documentation.</p>
+        </div>
+    </article>
+
+    <script>
+        function calculateCredit() {
+            // Federal credit calculation
+            const price = parseInt(document.getElementById('vehicle-price').value) || 0;
+            const batterySize = parseInt(document.getElementById('battery-size').value) || 0;
+            const stateRebate = parseInt(document.getElementById('state').value) || 0;
+            
+            // Simplified logic - real calculation would be more complex
+            let federalCredit = 0;
+            if (batterySize >= 17 && price <= 80000) {
+                federalCredit = Math.min(7500, price * 0.1);
+            } else if (batterySize >= 7 && price <= 55000) {
+                federalCredit = Math.min(3750, price * 0.05);
+            }
+            
+            const total = federalCredit + stateRebate;
+            
+            document.getElementById('savings-amount').textContent = '$' + total.toLocaleString();
+            document.getElementById('tax-result').style.display = 'block';
+        }
+    </script>
+    <script src="../dark-mode.js"></script>
+</body>
+</html>

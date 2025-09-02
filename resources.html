@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV Resources | EV Connect</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation (same as index.html) -->
+     <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">EV Connect</div>
+            <ul class="nav-links">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="vehicles.html">EV Vehicles</a></li>
+                <li><a href="charging.html">Charging Points</a></li>
+                <li><a href="resources.html" class="active">Resources</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="resources-page">
+        <section class="resources-hero">
+            <h1>EV Education & Resources</h1>
+            <br>
+            <p>Everything you need to know about electric vehicles</p>
+        </section>
+
+        <section class="articles-section">
+            <h2>Featured Articles</h2>
+            <div class="articles-grid">
+                <article class="article-card">
+                    <img src="ev-battery.jpeg" alt="EV Battery">
+                    <div class="article-content">
+                        <h3>Understanding EV Batteries</h3>
+                        <p>Learn about battery types, lifespan, and maintenance tips for your electric vehicle.</p>
+                        <a href="articles/batteries.html" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <img src="ev-charging.jpeg" alt="Home Charging">
+                    <div class="article-content">
+                        <h3>Home Charging Setup</h3>
+                        <p>A complete guide to installing a Level 2 charger at your home.</p>
+                        <a href="articles/charging.html" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <img src="ev-tax.jpeg" alt="EV Tax Credits">
+                    <div class="article-content">
+                        <h3>EV Tax Credits & Incentives</h3>
+                        <p>Discover available tax credits, rebates, and incentives for EV owners.</p>
+                        <a href="articles/tax-credits.html" class="read-more">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How long does it take to charge an EV?</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Charging time depends on the battery size and charger type. Level 1 (120V) can take 8-20 hours for a full charge, Level 2 (240V) takes 4-8 hours, and DC Fast Charging can provide 80% charge in 20-30 minutes.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How much does it cost to charge an EV?</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Cost varies by electricity rates and vehicle efficiency. On average, charging at home costs about $0.04-$0.08 per mile, compared to $0.10-$0.20 per mile for gasoline vehicles.</p>
+                    </div>
+                </div>
+                <!-- More FAQ items -->
+            </div>
+        </section>
+
+        <section class="video-resources">
+            <h2>Video Resources</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/5yY8kmLugvk?si=T0vlmrGaAwOauz0D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <h3>How Electric Vehicles Work</h3>
+                </div>
+                <div class="video-card">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/mT0qbRhwcvU?si=phfhCRZuzHA476Gy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <h3>EV Road Trip Planning</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (same as index.html) -->
+     <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About EV Connect</h3>
+                <p>Your trusted source for electric vehicle information and resources.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="vehicles.html">EV Vehicles</a></li>
+                    <li><a href="charging.html">Charging Points</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Subscribe</h3>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 EV Connect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="resources.js"></script>
+    <script src="main.js"></script>
+    <script src="dark-mode.js"></script>
+</body>
+</html>

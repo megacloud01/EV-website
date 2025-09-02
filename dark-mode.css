@@ -1,0 +1,56 @@
+/* Dark Mode Styles */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+.dark-mode .navbar {
+    background-color: #1e1e1e;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.dark-mode .nav-links a {
+    color: #e0e0e0;
+}
+
+.dark-mode .benefit-card,
+.dark-mode .ev-card,
+.dark-mode .info-card,
+.dark-mode .article-card,
+.dark-mode .faq-item,
+.dark-mode .video-card {
+    background-color: #1e1e1e;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    color: #e0e0e0;
+}
+
+.dark-mode .footer {
+    background-color: #1a1a1a;
+}
+
+.dark-mode .spec-item,
+.dark-mode .faq-question {
+    background-color: #2d2d2d;
+}
+
+.dark-mode .modal-content {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+.dark-mode .close-modal {
+    color: #aaa;
+}
+
+.dark-mode .filters select,
+.dark-mode .search-box input {
+    background-color: #2d2d2d;
+    color: #e0e0e0;
+    border-color: #444;
+}
+
+.dark-mode .map-controls button {
+    background-color: var(--dark-color);
+    color: #e0e0e0;
+}
+

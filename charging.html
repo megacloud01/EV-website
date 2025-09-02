@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV Charging Stations | EV Connect</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    
+</head>
+<body>
+    <!-- Navigation (same as index.html) -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">EV Connect</div>
+            <ul class="nav-links">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="vehicles.html">EV Vehicles</a></li>
+                <li><a href="charging.html" class="active">Charging Points</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="charging-page">
+        <section class="charging-hero">
+            <!-- new-->
+            <video autoplay muted loop playsinline class="charging-video">
+                <source src="charging_station.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+
+              <div class="charging-content">
+                <h1>Charging Station</h1>
+                <p>Fast. Reliable. Everywhere.</p>
+              </div>
+        </section>
+
+        <section class="charging-options">
+            <div class="map-container">
+                <div id="charging-map"></div>
+                <div class="map-controls">
+                    <button id="locate-me">Locate Me</button>
+                    <select id="charger-type-filter">
+                        <option value="all">All Charger Types</option>
+                        <option value="level2">Level 2</option>
+                        <option value="dcfast">DC Fast</option>
+                        <option value="tesla">Tesla Supercharger</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="stations-list">
+                <h2>Nearby Charging Stations</h2>
+                <div class="search-box">
+                    <input type="text" id="station-search" placeholder="Search by location...">
+                    <button id="search-btn">Search</button>
+                </div>
+                <div class="stations-container" id="stations-list">
+                    <!-- Filled by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section class="charging-info">
+            <h2>Charging Basics</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Level 1 Charging</h3>
+                    <p>120V outlet charging, adds 3-5 miles per hour. Best for overnight charging at home.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Level 2 Charging</h3>
+                    <p>240V charging, adds 12-80 miles per hour. Common at public stations and homes.</p>
+                </div>
+                <div class="info-card">
+                    <h3>DC Fast Charging</h3>
+                    <p>480V+ charging, adds 100-200 miles in 15-30 minutes. Best for long trips.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (same as index.html) -->
+     <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About EV Connect</h3>
+                <p>Your trusted source for electric vehicle information and resources.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="vehicles.html">EV Vehicles</a></li>
+                    <li><a href="charging.html">Charging Points</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Subscribe</h3>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 EV Connect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="charging.js"></script>
+    <script src="main.js"></script>
+    <script src="dark-mode.js"></script>
+</body>
+</html
